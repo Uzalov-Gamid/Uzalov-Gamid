@@ -64,29 +64,29 @@
 <text x="32" y="1593" fill="#9a9a9e" font-size="16">Forks</text>
 <text x="360" y="1593" fill="#f4f4f5" font-size="16" font-weight="600">0</text>
 <text x="32" y="1627" fill="#9a9a9e" font-size="16">Latest push</text>
-<text x="360" y="1627" fill="#f4f4f5" font-size="16" font-weight="600">Mellorin · 2026-12-14</text>
+<text x="360" y="1627" fill="#f4f4f5" font-size="16" font-weight="600">Mellorin · 2026-12-15</text>
 
     <text x="640" y="1491" fill="#9a9a9e" font-size="16">TypeScript</text>
     <rect x="770" y="1478" width="220" height="4" rx="2" fill="#1d1d20"/>
-    <rect x="770" y="1478" width="137" height="4" rx="2" fill="#f4f4f5" opacity="1.00"/>
-    <text x="1168" y="1491" text-anchor="end" fill="#9a9a9e" font-size="15">62.3%</text>
+    <rect x="770" y="1478" width="141" height="4" rx="2" fill="#f4f4f5" opacity="1.00"/>
+    <text x="1168" y="1491" text-anchor="end" fill="#9a9a9e" font-size="15">64.0%</text>
     <text x="640" y="1525" fill="#9a9a9e" font-size="16">Python</text>
     <rect x="770" y="1512" width="220" height="4" rx="2" fill="#1d1d20"/>
-    <rect x="770" y="1512" width="30" height="4" rx="2" fill="#f4f4f5" opacity="0.86"/>
-    <text x="1168" y="1525" text-anchor="end" fill="#9a9a9e" font-size="15">13.6%</text>
+    <rect x="770" y="1512" width="28" height="4" rx="2" fill="#f4f4f5" opacity="0.86"/>
+    <text x="1168" y="1525" text-anchor="end" fill="#9a9a9e" font-size="15">12.9%</text>
     <text x="640" y="1559" fill="#9a9a9e" font-size="16">CSS</text>
     <rect x="770" y="1546" width="220" height="4" rx="2" fill="#1d1d20"/>
     <rect x="770" y="1546" width="16" height="4" rx="2" fill="#f4f4f5" opacity="0.72"/>
-    <text x="1168" y="1559" text-anchor="end" fill="#9a9a9e" font-size="15">7.4%</text>
+    <text x="1168" y="1559" text-anchor="end" fill="#9a9a9e" font-size="15">7.1%</text>
     <text x="640" y="1593" fill="#9a9a9e" font-size="16">Lua</text>
     <rect x="770" y="1580" width="220" height="4" rx="2" fill="#1d1d20"/>
     <rect x="770" y="1580" width="10" height="4" rx="2" fill="#f4f4f5" opacity="0.58"/>
-    <text x="1168" y="1593" text-anchor="end" fill="#9a9a9e" font-size="15">4.7%</text>
+    <text x="1168" y="1593" text-anchor="end" fill="#9a9a9e" font-size="15">4.5%</text>
     <text x="640" y="1627" fill="#9a9a9e" font-size="16">QML</text>
     <rect x="770" y="1614" width="220" height="4" rx="2" fill="#1d1d20"/>
     <rect x="770" y="1614" width="9" height="4" rx="2" fill="#f4f4f5" opacity="0.44"/>
-    <text x="1168" y="1627" text-anchor="end" fill="#9a9a9e" font-size="15">4.1%</text>
+    <text x="1168" y="1627" text-anchor="end" fill="#9a9a9e" font-size="15">3.9%</text>
 <line x1="32" y1="1655" x2="1168" y2="1655" stroke="#1d1d20" stroke-width="1"/>
-<text x="32" y="1681" fill="#828288" font-size="13">Public data · updated daily · 14/12/2026, 22:11 MSK</text>
+<text x="32" y="1681" fill="#828288" font-size="13">Public data · updated daily · 16/12/2026, 02:03 MSK</text>
   </g>
 </svg>
